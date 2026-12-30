@@ -1,0 +1,18 @@
+Open index.html directly in a modern browser.
+
+For the best experience, run:
+
+  python3 server.py
+
+Then open:
+
+  http://localhost:8000
+
+Keyboard:
+  A/D or arrow keys: move
+  J: light attack
+  K: heavy attack
+  Left Shift: block
+  Space: dodge
+
+Touch controls appear on touch devices.

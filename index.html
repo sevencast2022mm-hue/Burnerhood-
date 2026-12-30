@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Burnerhood</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="game" aria-label="Burnerhood fighting game"></canvas>
+
+  <div id="ui">
+    <section id="menu" class="screen active">
+      <div class="brand">
+        <span class="brand-kicker">UNDERGROUND CIRCUIT</span>
+        <h1>BURNERHOOD</h1>
+      </div>
+      <nav class="menu-list" aria-label="Main menu">
+        <button data-action="versus"><span>01</span> PLAY</button>
+        <button data-action="online"><span>02</span> ONLINE MULTIPLAYER</button>
+        <button data-action="invite"><span>03</span> FRIEND INVITE</button>
+        <button data-action="select"><span>04</span> CHARACTER SELECT</button>
+        <button data-action="training"><span>05</span> TRAINING</button>
+        <button data-action="settings"><span>06</span> SETTINGS</button>
+      </nav>
+      <div class="menu-footer"><span id="build-label">BUILD 1.0</span><span>LOCAL TEST BUILD</span></div>
+    </section>
+
+    <section id="select" class="screen overlay">
+      <header><button class="back" data-action="back">← BACK</button><h2>SELECT FIGHTER</h2></header>
+      <div id="roster" class="roster"></div>
+      <footer class="select-footer">
+        <div><small>FIGHTING STYLE</small><strong id="fighter-style">Karate</strong></div>
+        <div><small>SIGNATURE MOVE</small><strong id="fighter-move">Rising Palm</strong></div>
+        <button class="primary" data-action="versus">START MATCH</button>
+      </footer>
+    </section>
+
+    <section id="settings" class="screen overlay">
+      <header><button class="back" data-action="back">← BACK</button><h2>SETTINGS</h2></header>
+      <div class="settings-panel">
+        <label><span>Game speed</span><input id="speed" type="range" min="0.75" max="1.25" step="0.25" value="1"></label>
+        <label><span>Volume</span><input id="volume" type="range" min="0" max="100" step="10" value="70"></label>
+        <label><span>Reduced effects</span><input id="effects" type="checkbox"></label>
+      </div>
+    </section>
+
+    <section id="room" class="screen overlay">
+      <header><button class="back" data-action="back">← BACK</button><h2>PRIVATE ROOM</h2></header>
+      <div class="room-panel">
+        <div class="room-status"><i></i><span id="connection-status">LOCAL DEMO NETWORK</span></div>
+        <label>ROOM ID<input id="room-id" readonly></label>
+        <button id="copy-link" class="primary">COPY INVITE LINK</button>
+        <div class="room-slots">
+          <div class="room-slot"><small>PLAYER 1</small><strong id="host-name">YOU</strong><span id="host-fighter">Aiko Mori</span></div>
+          <div class="room-slot waiting"><small>PLAYER 2</small><strong id="guest-name">WAITING…</strong><span>Open invite in a second tab</span></div>
+        </div>
+        <button id="room-ready" class="primary">READY</button>
+        <button id="leave-room" class="secondary">LEAVE ROOM</button>
+      </div>
+    </section>
+
+    <div id="hud" class="hud hidden">
+      <div class="fighter-hud left">
+        <strong id="p1-name">AIKO MORI</strong>
+        <div class="health"><i id="p1-health"></i></div>
+        <div class="rounds" id="p1-rounds"><i></i><i></i></div>
+      </div>
+      <div class="timer"><small>ROUND</small><strong id="timer">60</strong></div>
+      <div class="fighter-hud right">
+        <strong id="p2-name">REN TAKEDA</strong>
+        <div class="health"><i id="p2-health"></i></div>
+        <div class="rounds" id="p2-rounds"><i></i><i></i></div>
+      </div>
+    </div>
+
+    <div id="announcement" class="announcement hidden"></div>
+    <div id="mobile-controls" class="mobile-controls hidden">
+      <div class="dpad"><button data-key="left">◀</button><button data-key="right">▶</button></div>
+      <div class="actions">
+        <button data-key="block">BLOCK</button><button data-key="light">LIGHT</button>
+        <button data-key="heavy">HEAVY</button><button data-key="dodge">DODGE</button>
+      </div>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>

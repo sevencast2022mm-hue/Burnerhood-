@@ -1,0 +1,13 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.4",
+  "Category": "Games",
+  "Description": "A network-ready 1v1 fighting game foundation.",
+  "Modules": [
+    {
+      "Name": "Burnerhood",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}
