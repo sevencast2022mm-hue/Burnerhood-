@@ -1,5 +1,10 @@
 Open index.html directly in a modern browser.
 
+Android:
+  Install downloads/Burnerhood-Playable-Test.apk on an Android 6.0+ device.
+  This is a self-signed test build; allow installation from your file manager
+  or browser if Android asks.
+
 For the best experience, run:
 
   python3 server.py

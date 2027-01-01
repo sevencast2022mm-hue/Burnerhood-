@@ -10,3 +10,5 @@ Saved/
 *.userprefs
 __pycache__/
 *.pyc
+android/build/
+android/assets/

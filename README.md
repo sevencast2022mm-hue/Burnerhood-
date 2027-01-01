@@ -1,10 +1,22 @@
 # Burnerhood
 
-## Playable test download
+## Android APK
 
-This repository now includes a browser-based playable test build. Open
-`index.html`, or run `python3 server.py` and visit `http://localhost:8000`.
-The `downloads/Burnerhood-Playable-Test.zip` file is included for direct download.
+Download and install `downloads/Burnerhood-Playable-Test.apk` on an Android 6.0+
+device. If Android blocks installation, allow installs from your browser or file
+manager for this APK, then open **Burnerhood**. It is a self-signed test APK,
+not a Play Store release.
+
+Direct APK download: https://github.com/sevencast2022mm-hue/Burnerhood-/releases/latest/download/Burnerhood-Playable-Test.apk
+
+The APK is a WebView wrapper around the included browser game. Its local
+single-player match works offline. Invite-room presence is a same-browser-tab
+demo only; there is no cross-device online service. The APK hasn't been
+installed on a physical device in this environment.
+
+For desktop testing, open `index.html` or run `python3 server.py` and visit
+`http://localhost:8000`. `downloads/Burnerhood-Playable-Test.zip` contains the
+browser build.
 
 An Unreal Engine 5 C++ foundation for an original 1v1 fighting game. Open
 `Burnerhood.uproject` in Unreal Engine 5.4 or newer and let Unreal generate the
